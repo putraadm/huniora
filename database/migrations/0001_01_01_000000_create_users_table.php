@@ -19,7 +19,7 @@ return new class extends Migration
             $table->string('phone', 20)->unique();
             $table->string('password');
             $table->boolean('is_active')->default(true);
-            $table->timestamp('last_login_at');
+            $table->timestamp('last_login_at')->nullable();
             $table->rememberToken();
             $table->timestamps();
         });

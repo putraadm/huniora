@@ -13,8 +13,8 @@ return new class extends Migration
     {
         Schema::create('inquiries', function (Blueprint $table) {
             $table->id();
-            $table->foreignId('ticket_id')->constrained('tickets')->nullOnDelete();
-            $table->foreignId('tenant_id')->constrained('tenants')->nullOnDelete();
+            $table->foreignId('ticket_id')->nullable()->constrained('tickets')->nullOnDelete();
+            $table->foreignId('tenant_id')->nullable()->constrained('tenants')->nullOnDelete();
             $table->string('name', 120);
             $table->string('phone', 20);
             $table->string('email', 150);
